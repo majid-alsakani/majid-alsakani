@@ -64,7 +64,7 @@ def test_public_star_counts_use_public_endpoint(monkeypatch):
     client = GitHubClient("workflow-token")
     assert client._public_star_counts("u") == {"example": 7}
     assert "/users/u/repos?type=owner" in requested[0].full_url
-    assert not requested[0].has_header("Authorization")
+    assert requested[0].get_header("Authorization") == "Bearer workflow-token"
 
 
 class FakeClient(GitHubClient):
