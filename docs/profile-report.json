@@ -8,7 +8,7 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-11-28T07:43:04+00:00",
+  "generated_at": "2026-11-28T22:37:57+00:00",
   "heatmap": {
     "active_days": 33,
     "busiest_day": "2026-08-01",
@@ -1998,7 +1998,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 191,
+      "commits": 195,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2033,7 +2033,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 118,
+      "days_since_push": 119,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2101,7 +2101,7 @@
     },
     {
       "commits": 52,
-      "days_since_push": 92,
+      "days_since_push": 93,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": false,
@@ -2125,7 +2125,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 121,
+      "days_since_push": 122,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2143,7 +2143,7 @@
     },
     {
       "commits": 24,
-      "days_since_push": 10,
+      "days_since_push": 11,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2180,8 +2180,8 @@
   },
   "totals": {
     "active_repositories": 4,
-    "commits": 464,
-    "disk_usage_kb": 77051,
+    "commits": 468,
+    "disk_usage_kb": 77191,
     "followers": 8,
     "forks": 6,
     "impact_score": 87,
