@@ -190,7 +190,7 @@ class GitHubClient:
         self._sleep(delay)
 
     def _public_star_counts(self, login: str) -> dict[str, int]:
-        """Read public repository stars without the workflow token's repo scope."""
+        """Read public repository stars with the workflow token's rate limit."""
         counts: dict[str, int] = {}
         username = urllib.parse.quote(login, safe="")
         page = 1
@@ -201,6 +201,7 @@ class GitHubClient:
             request = urllib.request.Request(
                 url,
                 headers={
+                    "Authorization": f"Bearer {self._token}",
                     "Accept": "application/vnd.github+json",
                     "User-Agent": "profile-engine/1.0 (+https://github.com/majid-alsakani)",
                 },
