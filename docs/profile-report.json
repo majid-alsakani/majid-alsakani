@@ -8,7 +8,7 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-11-29T07:19:44+00:00",
+  "generated_at": "2026-11-29T20:28:13+00:00",
   "heatmap": {
     "active_days": 34,
     "busiest_day": "2026-08-01",
@@ -1968,7 +1968,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 196,
+      "commits": 199,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2003,7 +2003,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 119,
+      "days_since_push": 120,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2095,7 +2095,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 122,
+      "days_since_push": 123,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2113,7 +2113,7 @@
     },
     {
       "commits": 24,
-      "days_since_push": 11,
+      "days_since_push": 12,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2150,8 +2150,8 @@
   },
   "totals": {
     "active_repositories": 4,
-    "commits": 469,
-    "disk_usage_kb": 76452,
+    "commits": 472,
+    "disk_usage_kb": 76592,
     "followers": 8,
     "forks": 6,
     "impact_score": 87,
