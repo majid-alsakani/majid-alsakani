@@ -8,49 +8,14 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-11-28T22:37:57+00:00",
+  "generated_at": "2026-11-29T07:19:44+00:00",
   "heatmap": {
-    "active_days": 33,
+    "active_days": 34,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 8.9,
-    "daily_average": 0.57,
+    "consistency_percent": 9.3,
+    "daily_average": 0.58,
     "days": [
-      {
-        "count": 0,
-        "date": "2025-11-23",
-        "weekday": 6
-      },
-      {
-        "count": 0,
-        "date": "2025-11-24",
-        "weekday": 0
-      },
-      {
-        "count": 0,
-        "date": "2025-11-25",
-        "weekday": 1
-      },
-      {
-        "count": 0,
-        "date": "2025-11-26",
-        "weekday": 2
-      },
-      {
-        "count": 0,
-        "date": "2025-11-27",
-        "weekday": 3
-      },
-      {
-        "count": 0,
-        "date": "2025-11-28",
-        "weekday": 4
-      },
-      {
-        "count": 0,
-        "date": "2025-11-29",
-        "weekday": 5
-      },
       {
         "count": 0,
         "date": "2025-11-30",
@@ -1870,13 +1835,17 @@
         "count": 8,
         "date": "2026-11-28",
         "weekday": 5
+      },
+      {
+        "count": 2,
+        "date": "2026-11-29",
+        "weekday": 6
       }
     ],
-    "end": "2026-11-28",
+    "end": "2026-11-29",
     "max_day": 33,
     "peak_weekday": "Mon",
     "per_week": [
-      0,
       0,
       0,
       0,
@@ -1928,21 +1897,22 @@
       0,
       0,
       7,
-      8
+      8,
+      2
     ],
     "per_weekday": {
       "Fri": 4,
       "Mon": 54,
       "Sat": 54,
-      "Sun": 8,
+      "Sun": 10,
       "Thu": 9,
       "Tue": 44,
       "Wed": 37
     },
     "quietest_weekday": "Fri",
-    "start": "2025-11-23",
-    "total": 210,
-    "weekend_share_percent": 29.5,
+    "start": "2025-11-30",
+    "total": 212,
+    "weekend_share_percent": 30.2,
     "weeks": 53
   },
   "languages": [
@@ -1950,13 +1920,13 @@
       "bytes": 785117,
       "color": "#3178c6",
       "name": "TypeScript",
-      "percent": 58.25
+      "percent": 58.24
     },
     {
-      "bytes": 259546,
+      "bytes": 259628,
       "color": "#3572A5",
       "name": "Python",
-      "percent": 19.25
+      "percent": 19.26
     },
     {
       "bytes": 149128,
@@ -1998,7 +1968,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 195,
+      "commits": 196,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2067,7 +2037,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 5,
+      "days_since_push": 6,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2174,14 +2144,14 @@
   "schema_version": 2,
   "streak": {
     "best_day": 33,
-    "current": 1,
+    "current": 2,
     "longest": 7,
-    "total": 210
+    "total": 212
   },
   "totals": {
     "active_repositories": 4,
-    "commits": 468,
-    "disk_usage_kb": 77191,
+    "commits": 469,
+    "disk_usage_kb": 76452,
     "followers": 8,
     "forks": 6,
     "impact_score": 87,
