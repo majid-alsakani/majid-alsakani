@@ -8,7 +8,7 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-11-30T08:10:39+00:00",
+  "generated_at": "2026-12-01T01:55:13+00:00",
   "heatmap": {
     "active_days": 34,
     "busiest_day": "2026-08-01",
@@ -1845,9 +1845,14 @@
         "count": 0,
         "date": "2026-11-30",
         "weekday": 0
+      },
+      {
+        "count": 0,
+        "date": "2026-12-01",
+        "weekday": 1
       }
     ],
-    "end": "2026-11-30",
+    "end": "2026-12-01",
     "max_day": 33,
     "peak_weekday": "Mon",
     "per_week": [
@@ -1973,7 +1978,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 200,
+      "commits": 203,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2008,7 +2013,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 120,
+      "days_since_push": 121,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2042,7 +2047,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 7,
+      "days_since_push": 8,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2076,7 +2081,7 @@
     },
     {
       "commits": 52,
-      "days_since_push": 94,
+      "days_since_push": 95,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": false,
@@ -2100,7 +2105,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 123,
+      "days_since_push": 124,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2118,7 +2123,7 @@
     },
     {
       "commits": 24,
-      "days_since_push": 12,
+      "days_since_push": 13,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2149,14 +2154,14 @@
   "schema_version": 2,
   "streak": {
     "best_day": 33,
-    "current": 2,
+    "current": 0,
     "longest": 7,
     "total": 212
   },
   "totals": {
     "active_repositories": 4,
-    "commits": 473,
-    "disk_usage_kb": 76624,
+    "commits": 476,
+    "disk_usage_kb": 76764,
     "followers": 8,
     "forks": 6,
     "impact_score": 87,
