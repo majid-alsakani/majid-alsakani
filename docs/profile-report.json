@@ -8,12 +8,12 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-01T01:55:13+00:00",
+  "generated_at": "2026-12-02T02:14:50+00:00",
   "heatmap": {
     "active_days": 34,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 9.3,
+    "consistency_percent": 9.2,
     "daily_average": 0.58,
     "days": [
       {
@@ -1850,9 +1850,14 @@
         "count": 0,
         "date": "2026-12-01",
         "weekday": 1
+      },
+      {
+        "count": 0,
+        "date": "2026-12-02",
+        "weekday": 2
       }
     ],
-    "end": "2026-12-01",
+    "end": "2026-12-02",
     "max_day": 33,
     "peak_weekday": "Mon",
     "per_week": [
@@ -1978,7 +1983,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 203,
+      "commits": 205,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2013,7 +2018,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 121,
+      "days_since_push": 122,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2047,7 +2052,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 8,
+      "days_since_push": 9,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2080,8 +2085,37 @@
       "url": "https://github.com/majid-alsakani/sini-alkhafif-app"
     },
     {
+      "commits": 24,
+      "days_since_push": 14,
+      "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
+      "forks": 0,
+      "is_active": true,
+      "language": "Python",
+      "name": "developer-roadmap",
+      "open_issues": 0,
+      "stars": 5,
+      "topics": [
+        "ai-agents",
+        "arabic",
+        "backend",
+        "bilingual",
+        "developer-roadmap",
+        "devops",
+        "frontend",
+        "learning-path",
+        "python",
+        "roadmap",
+        "study-plan",
+        "majid-alsakani",
+        "professional-development",
+        "software-engineering",
+        "yemen"
+      ],
+      "url": "https://github.com/majid-alsakani/developer-roadmap"
+    },
+    {
       "commits": 52,
-      "days_since_push": 95,
+      "days_since_push": 96,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": false,
@@ -2105,7 +2139,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 124,
+      "days_since_push": 125,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2120,35 +2154,6 @@
         "typescript"
       ],
       "url": "https://github.com/majid-alsakani/majid-portfolio"
-    },
-    {
-      "commits": 24,
-      "days_since_push": 13,
-      "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
-      "forks": 0,
-      "is_active": true,
-      "language": "Python",
-      "name": "developer-roadmap",
-      "open_issues": 0,
-      "stars": 4,
-      "topics": [
-        "ai-agents",
-        "arabic",
-        "backend",
-        "bilingual",
-        "developer-roadmap",
-        "devops",
-        "frontend",
-        "learning-path",
-        "python",
-        "roadmap",
-        "study-plan",
-        "majid-alsakani",
-        "professional-development",
-        "software-engineering",
-        "yemen"
-      ],
-      "url": "https://github.com/majid-alsakani/developer-roadmap"
     }
   ],
   "schema_version": 2,
@@ -2160,12 +2165,12 @@
   },
   "totals": {
     "active_repositories": 4,
-    "commits": 476,
-    "disk_usage_kb": 76764,
+    "commits": 478,
+    "disk_usage_kb": 76885,
     "followers": 8,
     "forks": 6,
     "impact_score": 87,
     "public_repositories": 30,
-    "stars": 87
+    "stars": 88
   }
 }
