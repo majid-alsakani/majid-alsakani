@@ -8,13 +8,13 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-02T02:14:50+00:00",
+  "generated_at": "2026-12-03T07:07:37+00:00",
   "heatmap": {
     "active_days": 34,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
     "consistency_percent": 9.2,
-    "daily_average": 0.58,
+    "daily_average": 0.57,
     "days": [
       {
         "count": 0,
@@ -1855,9 +1855,14 @@
         "count": 0,
         "date": "2026-12-02",
         "weekday": 2
+      },
+      {
+        "count": 0,
+        "date": "2026-12-03",
+        "weekday": 3
       }
     ],
-    "end": "2026-12-02",
+    "end": "2026-12-03",
     "max_day": 33,
     "peak_weekday": "Mon",
     "per_week": [
@@ -1983,7 +1988,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 205,
+      "commits": 208,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2018,7 +2023,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 122,
+      "days_since_push": 123,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2052,7 +2057,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 9,
+      "days_since_push": 10,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2086,7 +2091,7 @@
     },
     {
       "commits": 24,
-      "days_since_push": 14,
+      "days_since_push": 15,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2115,7 +2120,7 @@
     },
     {
       "commits": 52,
-      "days_since_push": 96,
+      "days_since_push": 97,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": false,
@@ -2139,7 +2144,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 125,
+      "days_since_push": 126,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2165,8 +2170,8 @@
   },
   "totals": {
     "active_repositories": 4,
-    "commits": 478,
-    "disk_usage_kb": 76885,
+    "commits": 481,
+    "disk_usage_kb": 77025,
     "followers": 8,
     "forks": 6,
     "impact_score": 87,
