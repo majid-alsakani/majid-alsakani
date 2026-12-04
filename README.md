@@ -25,12 +25,23 @@
 <h3 align="center">I build products from idea to reality.</h3>
 
 <p align="center">
-  <em>I turn complex ideas into production-ready products, reliable systems, and practical AI-powered solutions.</em>
+  <em>I build Python backend services, automation workflows, and practical AI application prototypes.</em>
 </p>
 
 <p align="center">
   <strong>Backend &amp; AI Systems Engineer · Product Builder · Python · FastAPI · PostgreSQL · Yemen</strong>
 </p>
+
+### Selected work for engineering teams
+
+Open to remote Python backend, automation, and AI application development roles and scoped contract work from Yemen.
+
+- **Python automation and API integration** — [Profile Engine source](tools/profile-engine), including data collection, caching, report generation, and scheduled GitHub Actions runs.
+- **Agent workflow engineering** — [Omni-Agent AI source](https://github.com/majid-alsakani/omni-agent-ai), with FastAPI, LangGraph, session memory, CSV analysis, and deterministic local providers for development.
+- **Product development** — [Joobea case study](https://github.com/majid-alsakani/joobea-platform) and [Sini Al-Khafif product documentation](https://github.com/majid-alsakani/sini-alkhafif-app).
+
+Contact [majidalsakani@gmail.com](mailto:majidalsakani@gmail.com) for role details and technical discussions.
+
 
 <p align="center">
   <a href="https://github.com/majid-alsakani?tab=followers">
