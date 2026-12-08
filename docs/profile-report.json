@@ -8,7 +8,7 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-08T01:56:14+00:00",
+  "generated_at": "2026-12-08T18:15:25+00:00",
   "heatmap": {
     "active_days": 35,
     "busiest_day": "2026-08-01",
@@ -1978,7 +1978,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 223,
+      "commits": 225,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2013,7 +2013,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 128,
+      "days_since_push": 129,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2134,7 +2134,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 131,
+      "days_since_push": 132,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2160,8 +2160,8 @@
   },
   "totals": {
     "active_repositories": 4,
-    "commits": 497,
-    "disk_usage_kb": 77713,
+    "commits": 499,
+    "disk_usage_kb": 77836,
     "followers": 8,
     "forks": 7,
     "impact_score": 87,
