@@ -486,16 +486,16 @@ contact: majidalsakani@gmail.com
 > يُحدَّث تلقائيًا كل 6 ساعات عبر GitHub Actions — نشاط حقيقي مباشر من حسابي.
 
 <!--START_SECTION:activity-->
-- Pushed commits to [majid-alsakani/enterprise-backend-system](https://github.com/majid-alsakani/enterprise-backend-system)
-- Pushed commits to [majid-alsakani/majid-alsakani](https://github.com/majid-alsakani/majid-alsakani)
-- Opened [PR #1](https://github.com/majid-alsakani/enterprise-backend-system/pull/1) in [majid-alsakani/enterprise-backend-system](https://github.com/majid-alsakani/enterprise-backend-system)
-- Opened [PR #9](https://github.com/majid-alsakani/majid-alsakani/pull/9) in [majid-alsakani/majid-alsakani](https://github.com/majid-alsakani/majid-alsakani)
-- Pushed commits to [majid-alsakani/majid-alsakani](https://github.com/majid-alsakani/majid-alsakani)
-- Pushed commits to [majid-alsakani/majid-alsakani](https://github.com/majid-alsakani/majid-alsakani)
-- Pushed commits to [majid-alsakani/majid-alsakani](https://github.com/majid-alsakani/majid-alsakani)
-- Opened [PR #8](https://github.com/majid-alsakani/majid-alsakani/pull/8) in [majid-alsakani/majid-alsakani](https://github.com/majid-alsakani/majid-alsakani)
-- Pushed commits to [majid-alsakani/majid-alsakani](https://github.com/majid-alsakani/majid-alsakani)
-- Pushed commits to [majid-alsakani/majid-alsakani](https://github.com/majid-alsakani/majid-alsakani)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
+- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
 <!--END_SECTION:activity-->
 
 ---
