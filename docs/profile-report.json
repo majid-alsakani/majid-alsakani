@@ -8,12 +8,12 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-09T20:49:04+00:00",
+  "generated_at": "2026-12-10T14:25:09+00:00",
   "heatmap": {
     "active_days": 37,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 10.1,
+    "consistency_percent": 10.0,
     "daily_average": 0.68,
     "days": [
       {
@@ -1855,9 +1855,14 @@
         "count": 22,
         "date": "2026-12-09",
         "weekday": 2
+      },
+      {
+        "count": 0,
+        "date": "2026-12-10",
+        "weekday": 3
       }
     ],
-    "end": "2026-12-09",
+    "end": "2026-12-10",
     "max_day": 33,
     "peak_weekday": "Wed",
     "per_week": [
@@ -1983,7 +1988,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 229,
+      "commits": 230,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2052,7 +2057,7 @@
     },
     {
       "commits": 45,
-      "days_since_push": 0,
+      "days_since_push": 1,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2081,7 +2086,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 16,
+      "days_since_push": 17,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2115,7 +2120,7 @@
     },
     {
       "commits": 52,
-      "days_since_push": 103,
+      "days_since_push": 104,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": false,
@@ -2165,8 +2170,8 @@
   },
   "totals": {
     "active_repositories": 4,
-    "commits": 524,
-    "disk_usage_kb": 78404,
+    "commits": 525,
+    "disk_usage_kb": 78436,
     "followers": 8,
     "forks": 7,
     "impact_score": 87,
