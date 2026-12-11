@@ -8,13 +8,13 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-10T14:25:09+00:00",
+  "generated_at": "2026-12-11T09:12:24+00:00",
   "heatmap": {
-    "active_days": 37,
+    "active_days": 39,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 10.0,
-    "daily_average": 0.68,
+    "consistency_percent": 10.5,
+    "daily_average": 0.74,
     "days": [
       {
         "count": 0,
@@ -1857,12 +1857,17 @@
         "weekday": 2
       },
       {
-        "count": 0,
+        "count": 12,
         "date": "2026-12-10",
         "weekday": 3
+      },
+      {
+        "count": 8,
+        "date": "2026-12-11",
+        "weekday": 4
       }
     ],
-    "end": "2026-12-10",
+    "end": "2026-12-11",
     "max_day": 33,
     "peak_weekday": "Wed",
     "per_week": [
@@ -1918,21 +1923,21 @@
       7,
       8,
       6,
-      36
+      56
     ],
     "per_weekday": {
-      "Fri": 8,
+      "Fri": 16,
       "Mon": 54,
       "Sat": 54,
       "Sun": 10,
-      "Thu": 9,
+      "Thu": 21,
       "Tue": 58,
       "Wed": 59
     },
-    "quietest_weekday": "Fri",
+    "quietest_weekday": "Sun",
     "start": "2025-12-07",
-    "total": 252,
-    "weekend_share_percent": 25.4,
+    "total": 272,
+    "weekend_share_percent": 23.5,
     "weeks": 53
   },
   "languages": [
@@ -1940,55 +1945,55 @@
       "bytes": 785117,
       "color": "#3178c6",
       "name": "TypeScript",
-      "percent": 54.75
+      "percent": 51.8
+    },
+    {
+      "bytes": 316656,
+      "color": "#f1e05a",
+      "name": "JavaScript",
+      "percent": 20.89
     },
     {
       "bytes": 259628,
       "color": "#3572A5",
       "name": "Python",
-      "percent": 18.11
-    },
-    {
-      "bytes": 235049,
-      "color": "#f1e05a",
-      "name": "JavaScript",
-      "percent": 16.39
+      "percent": 17.13
     },
     {
       "bytes": 117654,
       "color": "#e34c26",
       "name": "HTML",
-      "percent": 8.2
+      "percent": 7.76
     },
     {
       "bytes": 15288,
       "color": "#663399",
       "name": "CSS",
-      "percent": 1.07
+      "percent": 1.01
     },
     {
       "bytes": 8514,
       "color": "#ff3670",
       "name": "Mermaid",
-      "percent": 0.59
+      "percent": 0.56
     },
     {
       "bytes": 8297,
       "color": "#336790",
       "name": "PLpgSQL",
-      "percent": 0.58
+      "percent": 0.55
     },
     {
       "bytes": 3661,
       "color": "#89e051",
       "name": "Shell",
-      "percent": 0.26
+      "percent": 0.24
     }
   ],
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 230,
+      "commits": 233,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2023,7 +2028,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 130,
+      "days_since_push": 131,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2056,8 +2061,8 @@
       "url": "https://github.com/majid-alsakani/joobea-platform"
     },
     {
-      "commits": 45,
-      "days_since_push": 1,
+      "commits": 52,
+      "days_since_push": 0,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2086,7 +2091,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 17,
+      "days_since_push": 18,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2119,11 +2124,11 @@
       "url": "https://github.com/majid-alsakani/sini-alkhafif-app"
     },
     {
-      "commits": 52,
-      "days_since_push": 104,
+      "commits": 55,
+      "days_since_push": 0,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
-      "is_active": false,
+      "is_active": true,
       "language": "JavaScript",
       "name": "majid-alsakani-portfolio",
       "open_issues": 0,
@@ -2144,7 +2149,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 133,
+      "days_since_push": 134,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2164,17 +2169,17 @@
   "schema_version": 2,
   "streak": {
     "best_day": 33,
-    "current": 2,
+    "current": 4,
     "longest": 7,
-    "total": 252
+    "total": 272
   },
   "totals": {
-    "active_repositories": 4,
-    "commits": 525,
-    "disk_usage_kb": 78436,
+    "active_repositories": 5,
+    "commits": 538,
+    "disk_usage_kb": 79523,
     "followers": 8,
     "forks": 7,
-    "impact_score": 87,
+    "impact_score": 91,
     "public_repositories": 30,
     "stars": 89
   }
