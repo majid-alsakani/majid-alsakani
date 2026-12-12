@@ -8,13 +8,13 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-11T09:12:24+00:00",
+  "generated_at": "2026-12-12T05:50:27+00:00",
   "heatmap": {
-    "active_days": 39,
+    "active_days": 40,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 10.5,
-    "daily_average": 0.74,
+    "consistency_percent": 10.8,
+    "daily_average": 0.77,
     "days": [
       {
         "count": 0,
@@ -1862,14 +1862,19 @@
         "weekday": 3
       },
       {
-        "count": 8,
+        "count": 10,
         "date": "2026-12-11",
         "weekday": 4
+      },
+      {
+        "count": 10,
+        "date": "2026-12-12",
+        "weekday": 5
       }
     ],
-    "end": "2026-12-11",
+    "end": "2026-12-12",
     "max_day": 33,
-    "peak_weekday": "Wed",
+    "peak_weekday": "Sat",
     "per_week": [
       0,
       0,
@@ -1923,12 +1928,12 @@
       7,
       8,
       6,
-      56
+      68
     ],
     "per_weekday": {
-      "Fri": 16,
+      "Fri": 18,
       "Mon": 54,
-      "Sat": 54,
+      "Sat": 64,
       "Sun": 10,
       "Thu": 21,
       "Tue": 58,
@@ -1936,8 +1941,8 @@
     },
     "quietest_weekday": "Sun",
     "start": "2025-12-07",
-    "total": 272,
-    "weekend_share_percent": 23.5,
+    "total": 284,
+    "weekend_share_percent": 26.1,
     "weeks": 53
   },
   "languages": [
@@ -1945,31 +1950,31 @@
       "bytes": 785117,
       "color": "#3178c6",
       "name": "TypeScript",
-      "percent": 51.8
+      "percent": 51.37
     },
     {
-      "bytes": 316656,
+      "bytes": 323099,
       "color": "#f1e05a",
       "name": "JavaScript",
-      "percent": 20.89
+      "percent": 21.14
     },
     {
-      "bytes": 259628,
+      "bytes": 265919,
       "color": "#3572A5",
       "name": "Python",
-      "percent": 17.13
+      "percent": 17.4
     },
     {
       "bytes": 117654,
       "color": "#e34c26",
       "name": "HTML",
-      "percent": 7.76
+      "percent": 7.7
     },
     {
       "bytes": 15288,
       "color": "#663399",
       "name": "CSS",
-      "percent": 1.01
+      "percent": 1.0
     },
     {
       "bytes": 8514,
@@ -1981,7 +1986,7 @@
       "bytes": 8297,
       "color": "#336790",
       "name": "PLpgSQL",
-      "percent": 0.55
+      "percent": 0.54
     },
     {
       "bytes": 3661,
@@ -1993,7 +1998,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 233,
+      "commits": 236,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2028,7 +2033,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 131,
+      "days_since_push": 132,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2061,7 +2066,7 @@
       "url": "https://github.com/majid-alsakani/joobea-platform"
     },
     {
-      "commits": 52,
+      "commits": 53,
       "days_since_push": 0,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
@@ -2091,7 +2096,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 18,
+      "days_since_push": 19,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2125,7 +2130,7 @@
     },
     {
       "commits": 55,
-      "days_since_push": 0,
+      "days_since_push": 1,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": true,
@@ -2149,7 +2154,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 134,
+      "days_since_push": 135,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2169,18 +2174,18 @@
   "schema_version": 2,
   "streak": {
     "best_day": 33,
-    "current": 4,
+    "current": 5,
     "longest": 7,
-    "total": 272
+    "total": 284
   },
   "totals": {
-    "active_repositories": 5,
-    "commits": 538,
-    "disk_usage_kb": 79523,
+    "active_repositories": 6,
+    "commits": 551,
+    "disk_usage_kb": 79908,
     "followers": 8,
     "forks": 7,
-    "impact_score": 91,
-    "public_repositories": 30,
-    "stars": 89
+    "impact_score": 94,
+    "public_repositories": 31,
+    "stars": 90
   }
 }
