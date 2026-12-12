@@ -621,13 +621,13 @@ contact: majidalsakani@gmail.com
 | Metric | Value |
 | --- | --- |
 | Public repositories | **31** |
-| Total commits | **551** |
-| Stars earned | **90** |
+| Total commits | **554** |
+| Stars earned | **117** |
 | Forks | **7** |
 | Shipped in the last 30 days | **6** repositories |
 | Contribution streak | **5** days (longest **7**) |
 | Contributions this year | **284** |
-| Engineering footprint score | **94/100** |
+| Engineering footprint score | **96/100** |
 
 ### 🧠 Language distribution
 
@@ -664,12 +664,12 @@ contact: majidalsakani@gmail.com
 
 | Repository | Language | Commits | Stars | Last push |
 | --- | --- | --- | --- | --- |
-| [`majid-alsakani`](https://github.com/majid-alsakani/majid-alsakani) | Python | 236 | 7 | 0d ago |
-| [`joobea-platform`](https://github.com/majid-alsakani/joobea-platform) | Other | 94 | 5 | 132d ago |
-| [`developer-roadmap`](https://github.com/majid-alsakani/developer-roadmap) | JavaScript | 53 | 6 | 0d ago |
-| [`sini-alkhafif-app`](https://github.com/majid-alsakani/sini-alkhafif-app) | Other | 36 | 5 | 19d ago |
+| [`majid-alsakani`](https://github.com/majid-alsakani/majid-alsakani) | Python | 239 | 8 | 0d ago |
+| [`joobea-platform`](https://github.com/majid-alsakani/joobea-platform) | Other | 94 | 6 | 133d ago |
+| [`developer-roadmap`](https://github.com/majid-alsakani/developer-roadmap) | JavaScript | 53 | 7 | 1d ago |
+| [`sini-alkhafif-app`](https://github.com/majid-alsakani/sini-alkhafif-app) | Other | 36 | 6 | 19d ago |
 | [`majid-alsakani-portfolio`](https://github.com/majid-alsakani/majid-alsakani-portfolio) | JavaScript | 55 | 2 | 1d ago |
-| [`majid-portfolio`](https://github.com/majid-alsakani/majid-portfolio) | TypeScript | 5 | 6 | 135d ago |
+| [`majid-portfolio`](https://github.com/majid-alsakani/majid-portfolio) | TypeScript | 5 | 7 | 136d ago |
 
 ### 📈 Full interactive report
 
@@ -677,7 +677,7 @@ contact: majidalsakani@gmail.com
 
 <sub>Pipeline health · cache hit rate <b>0.0%</b> (0 hit / 1 miss)</sub>
 
-<sub>Recomputed automatically by a GitHub Actions workflow · last run <code>2026-12-12 05:50 UTC</code></sub>
+<sub>Recomputed automatically by a GitHub Actions workflow · last run <code>2026-12-12 22:03 UTC</code></sub>
 
 <!-- PROFILE-ENGINE:END -->
 

@@ -8,7 +8,7 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-12T05:50:27+00:00",
+  "generated_at": "2026-12-12T22:03:49+00:00",
   "heatmap": {
     "active_days": 40,
     "busiest_day": "2026-08-01",
@@ -1998,7 +1998,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 236,
+      "commits": 239,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2006,7 +2006,7 @@
       "language": "Python",
       "name": "majid-alsakani",
       "open_issues": 1,
-      "stars": 7,
+      "stars": 8,
       "topics": [
         "backend",
         "developer",
@@ -2033,14 +2033,14 @@
     },
     {
       "commits": 94,
-      "days_since_push": 132,
+      "days_since_push": 133,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
       "language": "Other",
       "name": "joobea-platform",
       "open_issues": 0,
-      "stars": 5,
+      "stars": 6,
       "topics": [
         "fastapi",
         "job-matching",
@@ -2067,14 +2067,14 @@
     },
     {
       "commits": 53,
-      "days_since_push": 0,
+      "days_since_push": 1,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
       "language": "JavaScript",
       "name": "developer-roadmap",
       "open_issues": 0,
-      "stars": 6,
+      "stars": 7,
       "topics": [
         "ai-agents",
         "arabic",
@@ -2103,7 +2103,7 @@
       "language": "Other",
       "name": "sini-alkhafif-app",
       "open_issues": 0,
-      "stars": 5,
+      "stars": 6,
       "topics": [
         "ai",
         "arabic",
@@ -2154,14 +2154,14 @@
     },
     {
       "commits": 5,
-      "days_since_push": 135,
+      "days_since_push": 136,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
       "language": "TypeScript",
       "name": "majid-portfolio",
       "open_issues": 0,
-      "stars": 6,
+      "stars": 7,
       "topics": [
         "personal-website",
         "portfolio",
@@ -2180,12 +2180,12 @@
   },
   "totals": {
     "active_repositories": 6,
-    "commits": 551,
-    "disk_usage_kb": 79908,
+    "commits": 554,
+    "disk_usage_kb": 80052,
     "followers": 8,
     "forks": 7,
-    "impact_score": 94,
+    "impact_score": 96,
     "public_repositories": 31,
-    "stars": 90
+    "stars": 117
   }
 }
