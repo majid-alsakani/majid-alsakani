@@ -486,11 +486,11 @@ contact: majidalsakani@gmail.com
 > يُحدَّث تلقائيًا كل 6 ساعات عبر GitHub Actions — نشاط حقيقي مباشر من حسابي.
 
 <!--START_SECTION:activity-->
+- Pushed commits to [majid-alsakani/cantax](https://github.com/majid-alsakani/cantax)
+- Pushed commits to [majid-alsakani/cantax](https://github.com/majid-alsakani/cantax)
 - Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
 - Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
 - Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
-- Pushed commits to [majid-alsakani/majid-alsakani-portfolio](https://github.com/majid-alsakani/majid-alsakani-portfolio)
-- Pushed commits to [majid-alsakani/majid-alsakani-portfolio](https://github.com/majid-alsakani/majid-alsakani-portfolio)
 - Pushed commits to [majid-alsakani/majid-alsakani-portfolio](https://github.com/majid-alsakani/majid-alsakani-portfolio)
 - Pushed commits to [majid-alsakani/majid-alsakani-portfolio](https://github.com/majid-alsakani/majid-alsakani-portfolio)
 - Pushed commits to [majid-alsakani/majid-alsakani-portfolio](https://github.com/majid-alsakani/majid-alsakani-portfolio)
