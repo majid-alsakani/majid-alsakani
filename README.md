@@ -621,11 +621,11 @@ contact: majidalsakani@gmail.com
 | Metric | Value |
 | --- | --- |
 | Public repositories | **31** |
-| Total commits | **556** |
+| Total commits | **559** |
 | Stars earned | **117** |
 | Forks | **7** |
 | Shipped in the last 30 days | **6** repositories |
-| Contribution streak | **5** days (longest **7**) |
+| Contribution streak | **0** days (longest **7**) |
 | Contributions this year | **284** |
 | Engineering footprint score | **96/100** |
 
@@ -653,8 +653,8 @@ contact: majidalsakani@gmail.com
 
 | Rhythm signal | Value |
 | --- | --- |
-| Window | `2025-12-14` → `2026-12-13` (53 weeks) |
-| Days with activity | **40** (11.0% of the window) |
+| Window | `2025-12-14` → `2026-12-14` (53 weeks) |
+| Days with activity | **40** (10.9% of the window) |
 | Daily average | **0.78** contributions |
 | Peak weekday | **Sat** · quietest **Sun** |
 | Weekend share | **26.1%** |
@@ -664,12 +664,12 @@ contact: majidalsakani@gmail.com
 
 | Repository | Language | Commits | Stars | Last push |
 | --- | --- | --- | --- | --- |
-| [`majid-alsakani`](https://github.com/majid-alsakani/majid-alsakani) | Python | 241 | 8 | 0d ago |
-| [`joobea-platform`](https://github.com/majid-alsakani/joobea-platform) | Other | 94 | 6 | 133d ago |
-| [`developer-roadmap`](https://github.com/majid-alsakani/developer-roadmap) | JavaScript | 53 | 7 | 1d ago |
-| [`sini-alkhafif-app`](https://github.com/majid-alsakani/sini-alkhafif-app) | Other | 36 | 6 | 20d ago |
-| [`majid-alsakani-portfolio`](https://github.com/majid-alsakani/majid-alsakani-portfolio) | JavaScript | 55 | 2 | 2d ago |
-| [`majid-portfolio`](https://github.com/majid-alsakani/majid-portfolio) | TypeScript | 5 | 7 | 136d ago |
+| [`majid-alsakani`](https://github.com/majid-alsakani/majid-alsakani) | Python | 244 | 8 | 0d ago |
+| [`joobea-platform`](https://github.com/majid-alsakani/joobea-platform) | Other | 94 | 6 | 134d ago |
+| [`developer-roadmap`](https://github.com/majid-alsakani/developer-roadmap) | JavaScript | 53 | 7 | 2d ago |
+| [`sini-alkhafif-app`](https://github.com/majid-alsakani/sini-alkhafif-app) | Other | 36 | 6 | 21d ago |
+| [`majid-alsakani-portfolio`](https://github.com/majid-alsakani/majid-alsakani-portfolio) | JavaScript | 55 | 2 | 3d ago |
+| [`majid-portfolio`](https://github.com/majid-alsakani/majid-portfolio) | TypeScript | 5 | 7 | 137d ago |
 
 ### 📈 Full interactive report
 
@@ -677,7 +677,7 @@ contact: majidalsakani@gmail.com
 
 <sub>Pipeline health · cache hit rate <b>0.0%</b> (0 hit / 1 miss)</sub>
 
-<sub>Recomputed automatically by a GitHub Actions workflow · last run <code>2026-12-13 13:21 UTC</code></sub>
+<sub>Recomputed automatically by a GitHub Actions workflow · last run <code>2026-12-14 07:48 UTC</code></sub>
 
 <!-- PROFILE-ENGINE:END -->
 
