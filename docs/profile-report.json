@@ -8,13 +8,13 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-16T17:09:07+00:00",
+  "generated_at": "2026-12-17T00:00:23+00:00",
   "heatmap": {
-    "active_days": 40,
+    "active_days": 41,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 10.9,
-    "daily_average": 0.77,
+    "consistency_percent": 11.1,
+    "daily_average": 0.78,
     "days": [
       {
         "count": 0,
@@ -1852,12 +1852,17 @@
         "weekday": 1
       },
       {
-        "count": 0,
+        "count": 3,
         "date": "2026-12-16",
         "weekday": 2
+      },
+      {
+        "count": 0,
+        "date": "2026-12-17",
+        "weekday": 3
       }
     ],
-    "end": "2026-12-16",
+    "end": "2026-12-17",
     "max_day": 33,
     "peak_weekday": "Sat",
     "per_week": [
@@ -1913,7 +1918,7 @@
       8,
       6,
       68,
-      0
+      3
     ],
     "per_weekday": {
       "Fri": 18,
@@ -1922,12 +1927,12 @@
       "Sun": 10,
       "Thu": 21,
       "Tue": 58,
-      "Wed": 59
+      "Wed": 62
     },
     "quietest_weekday": "Sun",
     "start": "2025-12-14",
-    "total": 284,
-    "weekend_share_percent": 26.1,
+    "total": 287,
+    "weekend_share_percent": 25.8,
     "weeks": 53
   },
   "languages": [
@@ -1983,7 +1988,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 251,
+      "commits": 252,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2052,7 +2057,7 @@
     },
     {
       "commits": 53,
-      "days_since_push": 4,
+      "days_since_push": 5,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2115,7 +2120,7 @@
     },
     {
       "commits": 55,
-      "days_since_push": 5,
+      "days_since_push": 6,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": true,
@@ -2139,7 +2144,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 139,
+      "days_since_push": 140,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2159,15 +2164,15 @@
   "schema_version": 2,
   "streak": {
     "best_day": 33,
-    "current": 0,
+    "current": 1,
     "longest": 7,
-    "total": 284
+    "total": 287
   },
   "totals": {
     "active_repositories": 6,
-    "commits": 566,
-    "disk_usage_kb": 78619,
-    "followers": 8,
+    "commits": 567,
+    "disk_usage_kb": 78651,
+    "followers": 9,
     "forks": 7,
     "impact_score": 96,
     "public_repositories": 31,
