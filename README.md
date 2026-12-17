@@ -13,35 +13,44 @@
 -->
 <!-- canary:MJDALSK-CANARY-9F4C2E7A1B -->
 
+<h1 align="center">Majid Al-Sakani · ماجد السكني</h1>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/majid-alsakani/majid-alsakani/main/Assets/Meme/majid_meme.png" alt="Majid Al-Sakani | ماجد السكني - Backend and AI Systems Engineer - Yemen" width="100%" />
+  <strong>Product &amp; Software Engineer · Yemen</strong><br>
+  <span dir="rtl" lang="ar">مهندس منتجات وبرمجيات من اليمن</span>
+</p>
+<p align="center">
+  <a href="https://majid-alsakani.github.io/majid-alsakani-portfolio/">Portfolio</a> ·
+  <a href="https://majid-alsakani.github.io/majid-alsakani-portfolio/ar/">أعمالي بالعربية</a> ·
+  <a href="https://majid-alsakani.github.io/majid-alsakani-portfolio/career/">Hiring profile</a> ·
+  <a href="https://majid-alsakani.github.io/majid-alsakani-portfolio/ar/career/">الملف المهني</a> ·
+  <a href="mailto:majidalsakani@gmail.com">Email</a>
 </p>
 
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/majid-alsakani/majid-alsakani/main/Assets/Gif/message.gif" width="35px" alt="wave"> 
-  Majid Al-Sakani | ماجد السكني 👨‍💻
-</h1>
+## 🚀 Professional Summary / نبذة احترافية
 
-<h3 align="center">I build products from idea to reality.</h3>
+I build Python APIs, automation tools and bilingual learning products. I founded **Joobea** to help job seekers in Yemen find relevant roles. My work on **Omni-Agent AI** explores how people can check the numbers behind a recommendation.
+
+<p dir="rtl" lang="ar">أطوّر خدمات برمجية بلغة بايثون وأدوات للأتمتة ومنصات للتعلّم بالعربية والإنجليزية. أسّست <strong>جوبيا</strong> لمساعدة الباحثين عن عمل في اليمن، وأستكشف في مشروع <strong>أومني إيجنت</strong> كيف يستطيع المستخدم التحقّق من الأرقام التي تستند إليها التوصيات.</p>
+
+**Open to remote work** in Python backend development, automation and AI applications. [Discuss a project](https://majid-alsakani.github.io/majid-alsakani-portfolio/contact.html?intent=engineering).
+
+### Selected work / أعمال مختارة
+
+| Project | What you can explore | العربية |
+| --- | --- | --- |
+| [Omni-Agent AI](https://github.com/majid-alsakani/omni-agent-ai) | [Change one invoice ID in a sales prototype](https://majid-alsakani.github.io/majid-alsakani-portfolio/articles/average-order-value.html) | [جرّب حساب متوسط الطلب](https://majid-alsakani.github.io/majid-alsakani-portfolio/ar/articles/average-order-value.html) |
+| [Developer Roadmap](https://github.com/majid-alsakani/developer-roadmap) | [Explore the bilingual learning paths](https://majid-alsakani.github.io/developer-roadmap/) | [كيف صمّمت مسارات التعلّم](https://majid-alsakani.github.io/majid-alsakani-portfolio/ar/case-studies/developer-roadmap.html) |
+| [Sini Al-Khafif](https://github.com/majid-alsakani/sini-alkhafif-app) | [Chinese lessons for Arabic speakers](https://majid-alsakani.github.io/majid-alsakani-portfolio/case-studies/sini-alkhafif.html) | [تجربة تعلّم الصينية](https://majid-alsakani.github.io/majid-alsakani-portfolio/ar/career/#sini-alkhafif) |
+| [Joobea](https://github.com/majid-alsakani/joobea-platform) | [Job matching and CV analysis in Yemen](https://majid-alsakani.github.io/majid-alsakani-portfolio/case-studies/joobea.html) | [البحث عن وظيفة في اليمن](https://majid-alsakani.github.io/majid-alsakani-portfolio/ar/career/#joobea) |
+
+The [Profile Engine](https://github.com/majid-alsakani/majid-alsakani/tree/main/tools/profile-engine) powers the reports below with Python and GitHub Actions. [Explore the code and tests](https://github.com/majid-alsakani/majid-alsakani/tree/main/tools/profile-engine/tests).
+
+<details>
+<summary>Profile artwork and activity links · صور الملف وروابط النشاط</summary>
 
 <p align="center">
-  <em>I build Python backend services, automation workflows, and practical AI application prototypes.</em>
+  <img src="https://raw.githubusercontent.com/majid-alsakani/majid-alsakani/main/Assets/Meme/majid_meme.png" alt="Majid Al-Sakani | ماجد السكني - Product and Software Engineer - Yemen" width="100%" />
 </p>
-
-<p align="center">
-  <strong>Backend &amp; AI Systems Engineer · Product Builder · Python · FastAPI · PostgreSQL · Yemen</strong>
-</p>
-
-### Selected work for engineering teams
-
-Open to remote Python backend, automation, and AI application development roles and scoped contract work from Yemen.
-
-- **Python automation and API integration** — [Profile Engine source](tools/profile-engine), including data collection, caching, report generation, and scheduled GitHub Actions runs.
-- **Agent workflow engineering** — [Omni-Agent AI source](https://github.com/majid-alsakani/omni-agent-ai), with FastAPI, LangGraph, session memory, CSV analysis, and deterministic local providers for development.
-- **Product development** — [Joobea case study](https://github.com/majid-alsakani/joobea-platform) and [Sini Al-Khafif product documentation](https://github.com/majid-alsakani/sini-alkhafif-app).
-
-Contact [majidalsakani@gmail.com](mailto:majidalsakani@gmail.com) for role details and technical discussions.
-
 
 <p align="center">
   <a href="https://github.com/majid-alsakani?tab=followers">
@@ -49,9 +58,6 @@ Contact [majidalsakani@gmail.com](mailto:majidalsakani@gmail.com) for role detai
   </a>
   <a href="https://github.com/majid-alsakani?tab=repositories">
     <img src="https://img.shields.io/badge/Open%20to-Work%20%26%20Freelance-2ea44f?style=for-the-badge" alt="Open to work">
-  </a>
-  <a href="https://devimpact.osamamabkhot.dev/user/majid-alsakani">
-    <img src="https://img.shields.io/badge/DevImpact_Score-19.0-blue?style=flat-square&logo=github" alt="DevImpact Score: 19.0 (snapshot 2026-11-17)">
   </a>
   <a href="https://github.com/majid-alsakani">
     <img src="https://komarev.com/ghpvc/?username=majid-alsakani&color=blue&style=for-the-badge&label=Profile+Views" alt="Profile views"/>
@@ -76,55 +82,13 @@ Contact [majidalsakani@gmail.com](mailto:majidalsakani@gmail.com) for role detai
   </a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=600&lines=Backend+%26+AI+Systems+Engineer;Product+Builder;Python+%7C+FastAPI+%7C+Django;PostgreSQL+%7C+Docker+%7C+AWS;AI+Agents+%7C+RAG+%7C+Automation;Open+Source+Builder" alt="Typing SVG - English" />
-</p>
+[View the DevImpact profile](https://devimpact.osamamabkhot.dev/user/majid-alsakani)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=007ACC&center=true&vCenter=true&width=600&lines=مهندس+أنظمة+Backend+وAI;باني+منتجات+رقمية;Python+وFastAPI+وDjango;PostgreSQL+وDocker+وAWS;وكلاء+ذكاء+اصطناعي+وأتمتة;مطور+مشاريع+مفتوحة+المصدر" alt="Typing SVG - Arabic" />
-</p>
+</details>
 
-<p align="center">
-  <a href="mailto:majidalsakani@gmail.com">
-    <img src="https://img.shields.io/badge/Email-majidalsakani@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://github.com/majid-alsakani">
-    <img src="https://img.shields.io/badge/GitHub-majid--alsakani-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/majid-alsakani">
-    <img src="https://img.shields.io/badge/LinkedIn-MajidAlSakani-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://joobea.com">
-    <img src="https://img.shields.io/badge/Website-joobea.com-4A154B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
-  </a>
-</p>
+## Backend and AI engineering
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=120&section=header&text=Welcome%20to%20my%20Tech%20World&fontSize=30" />
-</p>
-
-<p align="center">
-  <img src="https://socialify.git.ci/majid-alsakani/majid-alsakani/image?description=1&font=Source%20Code%20Pro&forks=1&issues=1&language=1&name=1&owner=1&pattern=Plus&pulls=1&stargazers=1&theme=Dark" width="88%" alt="Majid Al-Sakani profile card">
-</p>
-
----
-
-## 🚀 Professional Summary / نبذة احترافية
-
-أنا مهندس أنظمة Backend وAI وباني منتجات، أركز على **Python** و**FastAPI** و**Django** و**PostgreSQL**، وأبني واجهات برمجية ومنصات أتمتة ومنتجات ذكاء اصطناعي موثوقة وقابلة للتشغيل في بيئات حقيقية. لدي أيضًا خبرة في تطوير الواجهات الأمامية باستخدام **React** و**TypeScript**، مما يساعدني على تحويل الفكرة إلى منتج متكامل من البنية الخلفية حتى تجربة المستخدم.
-
-I am Majid Al-Sakani, a Backend & AI Systems Engineer and Product Builder focused on Python, FastAPI, Django, PostgreSQL, automation platforms, and practical AI systems. I build reliable APIs and production-minded products, with additional experience in React and TypeScript that helps me take ideas from backend architecture to user-facing products.
-
-> 💼 **Open to opportunities:** Remote Backend Engineering, AI Application Engineering, and Product Engineering roles, freelance projects, and long-term collaboration.
-> 📩 Reach me at **majidalsakani@gmail.com**
-
----
-
-## Backend & AI Systems Engineer
-
-> **Backend & AI Systems Engineer | Python, FastAPI, PostgreSQL, Docker | Building reliable AI products from Yemen**
->
-> I build production-minded backend and AI systems with Python, FastAPI, PostgreSQL, Docker, and modern LLM workflows. My work focuses on reliable APIs, governed agents, evaluation, observability, and Arabic-first products. I founded Joobea, built bilingual developer learning tools, and maintain Omni Agent AI as an open-source systems project. Open to remote Backend, AI Application, and Product Engineering opportunities.
+My backend work focuses on APIs, data quality and the boundaries between automated analysis and human approval. [Review the architecture](https://majid-alsakani.github.io/majid-alsakani-portfolio/case-studies/omni-agent-ai.html) or [browse source-linked projects](https://majid-alsakani.github.io/majid-alsakani-portfolio/case-studies/).
 
 ### Cloud, Platform & Production Engineering
 
@@ -151,8 +115,8 @@ I build systems that can be **deployed, monitored, secured, updated, and rolled 
 name: Majid Al-Sakani            # ماجد السكني
 located_in: Sana'a, Yemen        # صنعاء، اليمن
 availability: Remote worldwide   # متاح عن بُعد لكل العالم
-role: Backend & AI Systems Engineer · Product Builder
-focus: ["Backend Architecture", "AI Agents", "Automation Platforms"]
+role: Product & Software Engineer
+focus: ["Python APIs", "AI workflows", "Automation", "Bilingual learning products"]
 company: Joobea (Founder)        # مؤسس منصة جوبيا
 languages_spoken: ["Arabic (native)", "English (professional)"]
 
@@ -166,7 +130,7 @@ stack:
 flagship_products:
   - ["Joobea", "AI recruitment platform fighting unemployment in Yemen", "joobea.com"]
   - ["Sini Al-Khafif", "AI Chinese learning (HSK 1-6) for Arabic speakers", "sinialkhafifapp.com"]
-  - ["Omni Agent AI", "Planner / Executor / Critic agent runtime with SSE streaming"]
+  - ["Omni Agent AI", "Agent orchestration and CSV analysis prototype"]
   - ["Profile Engine", "Zero-dependency Python analytics engine powering this README"]
 
 engineering_principles: ["Clean Architecture", "Test-Driven", "Automation-First",
@@ -183,7 +147,7 @@ contact: majidalsakani@gmail.com
 | 🔎 | Section / القسم | |
 | :--- | :--- | :--- |
 | 🚀 | [Professional Summary / نبذة احترافية](#-professional-summary--نبذة-احترافية) | من أنا وماذا أقدّم |
-| 🧠 | [Backend & AI Systems Engineer](#backend--ai-systems-engineer) | أنظمة Backend وAI جاهزة للإنتاج |
+| 🧠 | [Backend and AI engineering](#backend-and-ai-engineering) | خدمات بايثون وتطبيقات الذكاء الاصطناعي |
 | 🧬 | [Developer Card / بطاقة المطوّر](#-developer-card--بطاقة-المطوّر) | الستاك والمنتجات باختصار |
 | 🛠️ | [Core Expertise / الخبرات الأساسية](#️-core-expertise--الخبرات-الأساسية) | اللغات والأطر والأدوات |
 | ✨ | [Featured Projects / مشاريع مختارة](#-featured-projects--مشاريع-مختارة) | المنتجات الحقيقية |
@@ -502,14 +466,11 @@ contact: majidalsakani@gmail.com
 
 ## ✍️ Writing & Knowledge Sharing / كتابات ومشاركة المعرفة
 
-- [**🔥 How I built a self-updating GitHub profile with a pure-Python analytics engine**](https://majid-alsakani.github.io/majid-alsakani/)
-  _Zero dependencies, GraphQL caching, circuit breaker, SVG rendering — full interactive report._
-- [**🔥 Joobea — solving unemployment in Yemen with AI-driven job matching**](https://github.com/majid-alsakani/joobea-platform)
-  _Product story, architecture diagrams and a live product tour._
-- [**🔥 Sini Al-Khafif — teaching Chinese (HSK 1–6) to Arabic speakers with adaptive AI**](https://github.com/majid-alsakani/sini-alkhafif-app)
-  _Inside the app: real screenshots, learning engine and data model._
-- [**Omni Agent AI — Planner / Executor / Critic loop with real SSE streaming**](https://github.com/majid-alsakani/omni-agent-ai)
-  _A production-shaped agent runtime with a real tool registry._
+- [How one invoice ID changed average order value from 24 to 16](https://majid-alsakani.github.io/majid-alsakani-portfolio/articles/average-order-value.html) · [لماذا هبط متوسط الطلب من 24 إلى 16 رغم ثبات المبيعات؟](https://majid-alsakani.github.io/majid-alsakani-portfolio/ar/articles/average-order-value.html)
+- [Planner, executor and critic in Omni-Agent AI](https://majid-alsakani.github.io/majid-alsakani-portfolio/articles/planner-executor-critic-ai-architecture.html)
+- [Building a job platform for Yemen](https://majid-alsakani.github.io/majid-alsakani-portfolio/articles/building-ai-job-platform-yemen.html)
+- [Designing a bilingual developer roadmap](https://majid-alsakani.github.io/majid-alsakani-portfolio/articles/developer-roadmap-arabic.html)
+- [Python profile analytics and the live report](https://majid-alsakani.github.io/majid-alsakani/)
 
 ---
 
@@ -542,7 +503,8 @@ contact: majidalsakani@gmail.com
 - **Email:** [majidalsakani@gmail.com](mailto:majidalsakani@gmail.com)
 - **GitHub:** [majid-alsakani](https://github.com/majid-alsakani)
 - **LinkedIn:** [Majid Al-Sakani](https://www.linkedin.com/in/majid-alsakani)
-- **Website:** [joobea.com](https://joobea.com)
+- **Portfolio:** [English](https://majid-alsakani.github.io/majid-alsakani-portfolio/) · [العربية](https://majid-alsakani.github.io/majid-alsakani-portfolio/ar/)
+- **Joobea:** [joobea.com](https://joobea.com)
 - **Location:** Sana'a, Yemen 🇾🇪 — Available worldwide (Remote)
 
 <p align="center">
@@ -559,7 +521,7 @@ contact: majidalsakani@gmail.com
   <a href="https://github.com/majid-alsakani"><img src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/majid-alsakani"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:majidalsakani@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://joobea.com"><img src="https://img.shields.io/badge/Website-joobea.com-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://majid-alsakani.github.io/majid-alsakani-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Majid_Al--Sakani-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://sinialkhafifapp.com"><img src="https://img.shields.io/badge/Product-sinialkhafifapp.com-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Product"></a>
 </p>
 
