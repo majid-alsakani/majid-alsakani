@@ -8,7 +8,7 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-18T12:38:36+00:00",
+  "generated_at": "2026-12-18T21:55:28+00:00",
   "heatmap": {
     "active_days": 43,
     "busiest_day": "2026-08-01",
@@ -1993,7 +1993,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 261,
+      "commits": 262,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2028,7 +2028,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 138,
+      "days_since_push": 139,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2062,7 +2062,7 @@
     },
     {
       "commits": 53,
-      "days_since_push": 6,
+      "days_since_push": 7,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2132,7 +2132,7 @@
       "language": "JavaScript",
       "name": "majid-alsakani-portfolio",
       "open_issues": 0,
-      "stars": 2,
+      "stars": 3,
       "topics": [
         "ai",
         "django",
@@ -2149,7 +2149,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 141,
+      "days_since_push": 142,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2175,12 +2175,12 @@
   },
   "totals": {
     "active_repositories": 6,
-    "commits": 577,
-    "disk_usage_kb": 79090,
+    "commits": 578,
+    "disk_usage_kb": 79122,
     "followers": 10,
     "forks": 7,
     "impact_score": 96,
     "public_repositories": 31,
-    "stars": 117
+    "stars": 119
   }
 }
