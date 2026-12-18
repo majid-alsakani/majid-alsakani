@@ -583,17 +583,17 @@ contact: majidalsakani@gmail.com
 | Metric | Value |
 | --- | --- |
 | Public repositories | **31** |
-| Total commits | **571** |
+| Total commits | **574** |
 | Stars earned | **117** |
 | Forks | **7** |
 | Shipped in the last 30 days | **6** repositories |
-| Contribution streak | **1** days (longest **7**) |
-| Contributions this year | **287** |
+| Contribution streak | **3** days (longest **7**) |
+| Contributions this year | **292** |
 | Engineering footprint score | **96/100** |
 
 ### 🧠 Language distribution
 
-**TypeScript** 51.4% · **JavaScript** 21.1% · **Python** 17.4% · **HTML** 7.7% · **CSS** 1.0% · **Mermaid** 0.6%
+**TypeScript** 51.3% · **JavaScript** 21.2% · **Python** 17.4% · **HTML** 7.7% · **CSS** 1.0% · **Mermaid** 0.6%
 
 ### 🔥 Commit distribution — weekday × week
 
@@ -605,32 +605,32 @@ contact: majidalsakani@gmail.com
 
 | Weekday | Distribution | Contributions | Share |
 | --- | --- | --- | --- |
-| Mon | `██████████░░` | 54 | 18.8% |
-| Tue | `███████████░` | 58 | 20.2% |
-| Wed | `████████████` | 62 | 21.6% |
-| Thu | `████░░░░░░░░` | 21 | 7.3% |
-| Fri | `███░░░░░░░░░` | 18 | 6.3% |
-| Sat | `████████████` | 64 | 22.3% |
-| Sun | `██░░░░░░░░░░` | 10 | 3.5% |
+| Mon | `██████████░░` | 54 | 18.5% |
+| Tue | `███████████░` | 58 | 19.9% |
+| Wed | `████████████` | 62 | 21.2% |
+| Thu | `████░░░░░░░░` | 23 | 7.9% |
+| Fri | `████░░░░░░░░` | 21 | 7.2% |
+| Sat | `████████████` | 64 | 21.9% |
+| Sun | `██░░░░░░░░░░` | 10 | 3.4% |
 
 | Rhythm signal | Value |
 | --- | --- |
-| Window | `2025-12-14` → `2026-12-17` (53 weeks) |
-| Days with activity | **41** (11.1% of the window) |
-| Daily average | **0.78** contributions |
+| Window | `2025-12-14` → `2026-12-18` (53 weeks) |
+| Days with activity | **43** (11.6% of the window) |
+| Daily average | **0.79** contributions |
 | Peak weekday | **Sat** · quietest **Sun** |
-| Weekend share | **25.8%** |
+| Weekend share | **25.3%** |
 | Busiest single day | **33** on `2026-08-01` |
 
 ### 🚀 Most active work
 
 | Repository | Language | Commits | Stars | Last push |
 | --- | --- | --- | --- | --- |
-| [`majid-alsakani`](https://github.com/majid-alsakani/majid-alsakani) | Python | 256 | 8 | 0d ago |
+| [`majid-alsakani`](https://github.com/majid-alsakani/majid-alsakani) | Python | 258 | 8 | 0d ago |
 | [`joobea-platform`](https://github.com/majid-alsakani/joobea-platform) | Other | 94 | 6 | 138d ago |
 | [`developer-roadmap`](https://github.com/majid-alsakani/developer-roadmap) | JavaScript | 53 | 7 | 6d ago |
-| [`sini-alkhafif-app`](https://github.com/majid-alsakani/sini-alkhafif-app) | Other | 36 | 6 | 24d ago |
-| [`majid-alsakani-portfolio`](https://github.com/majid-alsakani/majid-alsakani-portfolio) | JavaScript | 55 | 2 | 6d ago |
+| [`sini-alkhafif-app`](https://github.com/majid-alsakani/sini-alkhafif-app) | Other | 36 | 6 | 25d ago |
+| [`majid-alsakani-portfolio`](https://github.com/majid-alsakani/majid-alsakani-portfolio) | JavaScript | 56 | 2 | 0d ago |
 | [`majid-portfolio`](https://github.com/majid-alsakani/majid-portfolio) | TypeScript | 5 | 7 | 141d ago |
 
 ### 📈 Full interactive report
@@ -639,7 +639,7 @@ contact: majidalsakani@gmail.com
 
 <sub>Pipeline health · cache hit rate <b>0.0%</b> (0 hit / 1 miss)</sub>
 
-<sub>Recomputed automatically by a GitHub Actions workflow · last run <code>2026-12-17 22:01 UTC</code></sub>
+<sub>Recomputed automatically by a GitHub Actions workflow · last run <code>2026-12-18 05:15 UTC</code></sub>
 
 <!-- PROFILE-ENGINE:END -->
 

@@ -8,13 +8,13 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-17T22:01:11+00:00",
+  "generated_at": "2026-12-18T05:15:13+00:00",
   "heatmap": {
-    "active_days": 41,
+    "active_days": 43,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 11.1,
-    "daily_average": 0.78,
+    "consistency_percent": 11.6,
+    "daily_average": 0.79,
     "days": [
       {
         "count": 0,
@@ -1857,12 +1857,17 @@
         "weekday": 2
       },
       {
-        "count": 0,
+        "count": 2,
         "date": "2026-12-17",
         "weekday": 3
+      },
+      {
+        "count": 3,
+        "date": "2026-12-18",
+        "weekday": 4
       }
     ],
-    "end": "2026-12-17",
+    "end": "2026-12-18",
     "max_day": 33,
     "peak_weekday": "Sat",
     "per_week": [
@@ -1918,21 +1923,21 @@
       8,
       6,
       68,
-      3
+      8
     ],
     "per_weekday": {
-      "Fri": 18,
+      "Fri": 21,
       "Mon": 54,
       "Sat": 64,
       "Sun": 10,
-      "Thu": 21,
+      "Thu": 23,
       "Tue": 58,
       "Wed": 62
     },
     "quietest_weekday": "Sun",
     "start": "2025-12-14",
-    "total": 287,
-    "weekend_share_percent": 25.8,
+    "total": 292,
+    "weekend_share_percent": 25.3,
     "weeks": 53
   },
   "languages": [
@@ -1940,25 +1945,25 @@
       "bytes": 785117,
       "color": "#3178c6",
       "name": "TypeScript",
-      "percent": 51.37
+      "percent": 51.31
     },
     {
-      "bytes": 323099,
+      "bytes": 324798,
       "color": "#f1e05a",
       "name": "JavaScript",
-      "percent": 21.14
+      "percent": 21.23
     },
     {
       "bytes": 265919,
       "color": "#3572A5",
       "name": "Python",
-      "percent": 17.4
+      "percent": 17.38
     },
     {
       "bytes": 117654,
       "color": "#e34c26",
       "name": "HTML",
-      "percent": 7.7
+      "percent": 7.69
     },
     {
       "bytes": 15288,
@@ -1988,7 +1993,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 256,
+      "commits": 258,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2086,7 +2091,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 24,
+      "days_since_push": 25,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2119,8 +2124,8 @@
       "url": "https://github.com/majid-alsakani/sini-alkhafif-app"
     },
     {
-      "commits": 55,
-      "days_since_push": 6,
+      "commits": 56,
+      "days_since_push": 0,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": true,
@@ -2164,15 +2169,15 @@
   "schema_version": 2,
   "streak": {
     "best_day": 33,
-    "current": 1,
+    "current": 3,
     "longest": 7,
-    "total": 287
+    "total": 292
   },
   "totals": {
     "active_repositories": 6,
-    "commits": 571,
-    "disk_usage_kb": 78842,
-    "followers": 9,
+    "commits": 574,
+    "disk_usage_kb": 78946,
+    "followers": 10,
     "forks": 7,
     "impact_score": 96,
     "public_repositories": 31,
