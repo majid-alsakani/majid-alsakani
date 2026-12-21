@@ -8,12 +8,12 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-20T21:32:19+00:00",
+  "generated_at": "2026-12-21T05:31:08+00:00",
   "heatmap": {
     "active_days": 43,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 11.8,
+    "consistency_percent": 11.7,
     "daily_average": 0.8,
     "days": [
       {
@@ -1840,9 +1840,14 @@
         "count": 0,
         "date": "2026-12-20",
         "weekday": 6
+      },
+      {
+        "count": 0,
+        "date": "2026-12-21",
+        "weekday": 0
       }
     ],
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "max_day": 33,
     "peak_weekday": "Sat",
     "per_week": [
@@ -1968,7 +1973,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 273,
+      "commits": 274,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2066,7 +2071,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 27,
+      "days_since_push": 28,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2100,7 +2105,7 @@
     },
     {
       "commits": 56,
-      "days_since_push": 2,
+      "days_since_push": 3,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": true,
@@ -2150,8 +2155,8 @@
   },
   "totals": {
     "active_repositories": 6,
-    "commits": 589,
-    "disk_usage_kb": 79583,
+    "commits": 590,
+    "disk_usage_kb": 79614,
     "followers": 10,
     "forks": 7,
     "impact_score": 96,
