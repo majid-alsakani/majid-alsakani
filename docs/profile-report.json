@@ -8,13 +8,13 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-21T15:05:09+00:00",
+  "generated_at": "2026-12-22T00:29:56+00:00",
   "heatmap": {
-    "active_days": 43,
+    "active_days": 44,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 11.7,
-    "daily_average": 0.8,
+    "consistency_percent": 12.0,
+    "daily_average": 0.83,
     "days": [
       {
         "count": 0,
@@ -1845,11 +1845,16 @@
         "count": 0,
         "date": "2026-12-21",
         "weekday": 0
+      },
+      {
+        "count": 11,
+        "date": "2026-12-22",
+        "weekday": 1
       }
     ],
-    "end": "2026-12-21",
+    "end": "2026-12-22",
     "max_day": 33,
-    "peak_weekday": "Sat",
+    "peak_weekday": "Tue",
     "per_week": [
       0,
       0,
@@ -1903,7 +1908,7 @@
       6,
       68,
       8,
-      0
+      11
     ],
     "per_weekday": {
       "Fri": 21,
@@ -1911,13 +1916,13 @@
       "Sat": 64,
       "Sun": 10,
       "Thu": 23,
-      "Tue": 58,
+      "Tue": 69,
       "Wed": 62
     },
     "quietest_weekday": "Sun",
     "start": "2025-12-21",
-    "total": 292,
-    "weekend_share_percent": 25.3,
+    "total": 303,
+    "weekend_share_percent": 24.4,
     "weeks": 53
   },
   "languages": [
@@ -1925,19 +1930,19 @@
       "bytes": 785117,
       "color": "#3178c6",
       "name": "TypeScript",
-      "percent": 51.31
+      "percent": 51.29
     },
     {
-      "bytes": 324798,
+      "bytes": 325371,
       "color": "#f1e05a",
       "name": "JavaScript",
-      "percent": 21.23
+      "percent": 21.26
     },
     {
       "bytes": 265919,
       "color": "#3572A5",
       "name": "Python",
-      "percent": 17.38
+      "percent": 17.37
     },
     {
       "bytes": 117654,
@@ -1973,7 +1978,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 276,
+      "commits": 277,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2042,7 +2047,7 @@
     },
     {
       "commits": 53,
-      "days_since_push": 9,
+      "days_since_push": 10,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2071,7 +2076,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 28,
+      "days_since_push": 29,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": true,
@@ -2104,8 +2109,8 @@
       "url": "https://github.com/majid-alsakani/sini-alkhafif-app"
     },
     {
-      "commits": 56,
-      "days_since_push": 3,
+      "commits": 61,
+      "days_since_push": 0,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": true,
@@ -2129,7 +2134,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 144,
+      "days_since_push": 145,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2149,14 +2154,14 @@
   "schema_version": 2,
   "streak": {
     "best_day": 33,
-    "current": 0,
+    "current": 1,
     "longest": 7,
-    "total": 292
+    "total": 303
   },
   "totals": {
     "active_repositories": 6,
-    "commits": 592,
-    "disk_usage_kb": 79740,
+    "commits": 598,
+    "disk_usage_kb": 85306,
     "followers": 10,
     "forks": 7,
     "impact_score": 96,
