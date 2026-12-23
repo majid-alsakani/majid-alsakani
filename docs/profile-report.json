@@ -8,7 +8,7 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-23T13:41:27+00:00",
+  "generated_at": "2026-12-23T22:52:57+00:00",
   "heatmap": {
     "active_days": 44,
     "busiest_day": "2026-08-01",
@@ -1983,7 +1983,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 285,
+      "commits": 286,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2018,7 +2018,7 @@
     },
     {
       "commits": 94,
-      "days_since_push": 143,
+      "days_since_push": 144,
       "description": "Joobea — I'm Majid Al-Sakani, a Yemeni Full Stack developer, and I built this AI recruitment platform to fight unemployment in Yemen: smart job matching, ATS CV analyzer, employer dashboards, freelance & mentorship, Arabic-first RTL. Live at joobea.com",
       "forks": 1,
       "is_active": false,
@@ -2052,7 +2052,7 @@
     },
     {
       "commits": 53,
-      "days_since_push": 11,
+      "days_since_push": 12,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2139,7 +2139,7 @@
     },
     {
       "commits": 5,
-      "days_since_push": 146,
+      "days_since_push": 147,
       "description": "A modern web portfolio showcasing Full Stack development skills with TypeScript, React, and TailwindCSS. Demonstrates responsive design and interactive UI/UX.",
       "forks": 0,
       "is_active": false,
@@ -2165,9 +2165,9 @@
   },
   "totals": {
     "active_repositories": 6,
-    "commits": 610,
-    "disk_usage_kb": 87782,
-    "followers": 10,
+    "commits": 611,
+    "disk_usage_kb": 87814,
+    "followers": 11,
     "forks": 7,
     "impact_score": 96,
     "public_repositories": 31,
