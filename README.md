@@ -451,13 +451,13 @@ contact: majidalsakani@gmail.com
 
 <!--START_SECTION:activity-->
 - Pushed commits to [majid-alsakani/majid-alsakani-portfolio](https://github.com/majid-alsakani/majid-alsakani-portfolio)
+- Pushed commits to [majid-alsakani/majid-alsakani-portfolio](https://github.com/majid-alsakani/majid-alsakani-portfolio)
 - Pushed commits to [Roqia-alhamoud/roqia-alhamoud-portfolio](https://github.com/Roqia-alhamoud/roqia-alhamoud-portfolio)
 - Pushed commits to [majid-alsakani/majid-alsakani](https://github.com/majid-alsakani/majid-alsakani)
 - Pushed commits to [majid-alsakani/majid-alsakani-portfolio](https://github.com/majid-alsakani/majid-alsakani-portfolio)
 - Opened [PR #2529](https://github.com/pypa/hatch/pull/2529) in [pypa/hatch](https://github.com/pypa/hatch)
 - Pushed commits to [majid-alsakani/cantax](https://github.com/majid-alsakani/cantax)
 - Pushed commits to [majid-alsakani/cantax](https://github.com/majid-alsakani/cantax)
-- Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
 - Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
 - Pushed commits to [majid-alsakani/developer-roadmap](https://github.com/majid-alsakani/developer-roadmap)
 <!--END_SECTION:activity-->
