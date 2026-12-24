@@ -8,12 +8,12 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-23T22:52:57+00:00",
+  "generated_at": "2026-12-24T05:58:41+00:00",
   "heatmap": {
     "active_days": 44,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 12.0,
+    "consistency_percent": 11.9,
     "daily_average": 0.84,
     "days": [
       {
@@ -1855,9 +1855,14 @@
         "count": 0,
         "date": "2026-12-23",
         "weekday": 2
+      },
+      {
+        "count": 0,
+        "date": "2026-12-24",
+        "weekday": 3
       }
     ],
-    "end": "2026-12-23",
+    "end": "2026-12-24",
     "max_day": 33,
     "peak_weekday": "Tue",
     "per_week": [
@@ -1983,7 +1988,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 286,
+      "commits": 288,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2081,10 +2086,10 @@
     },
     {
       "commits": 36,
-      "days_since_push": 30,
+      "days_since_push": 31,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
-      "is_active": true,
+      "is_active": false,
       "language": "Other",
       "name": "sini-alkhafif-app",
       "open_issues": 0,
@@ -2159,17 +2164,17 @@
   "schema_version": 2,
   "streak": {
     "best_day": 33,
-    "current": 1,
+    "current": 0,
     "longest": 7,
     "total": 309
   },
   "totals": {
-    "active_repositories": 6,
-    "commits": 611,
-    "disk_usage_kb": 87814,
+    "active_repositories": 5,
+    "commits": 613,
+    "disk_usage_kb": 87864,
     "followers": 11,
     "forks": 7,
-    "impact_score": 96,
+    "impact_score": 92,
     "public_repositories": 31,
     "stars": 119
   }
