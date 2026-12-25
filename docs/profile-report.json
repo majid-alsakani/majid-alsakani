@@ -8,7 +8,7 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-24T22:49:27+00:00",
+  "generated_at": "2026-12-25T05:55:03+00:00",
   "heatmap": {
     "active_days": 44,
     "busiest_day": "2026-08-01",
@@ -1860,9 +1860,14 @@
         "count": 0,
         "date": "2026-12-24",
         "weekday": 3
+      },
+      {
+        "count": 0,
+        "date": "2026-12-25",
+        "weekday": 4
       }
     ],
-    "end": "2026-12-24",
+    "end": "2026-12-25",
     "max_day": 33,
     "peak_weekday": "Tue",
     "per_week": [
@@ -1988,7 +1993,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 291,
+      "commits": 292,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2086,7 +2091,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 31,
+      "days_since_push": 32,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": false,
@@ -2170,8 +2175,8 @@
   },
   "totals": {
     "active_repositories": 5,
-    "commits": 616,
-    "disk_usage_kb": 88023,
+    "commits": 617,
+    "disk_usage_kb": 88055,
     "followers": 12,
     "forks": 7,
     "impact_score": 92,
