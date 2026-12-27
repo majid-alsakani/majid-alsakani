@@ -8,49 +8,14 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2026-12-26T21:45:54+00:00",
+  "generated_at": "2026-12-27T13:08:33+00:00",
   "heatmap": {
     "active_days": 44,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
-    "consistency_percent": 11.9,
-    "daily_average": 0.83,
+    "consistency_percent": 12.1,
+    "daily_average": 0.85,
     "days": [
-      {
-        "count": 0,
-        "date": "2025-12-21",
-        "weekday": 6
-      },
-      {
-        "count": 0,
-        "date": "2025-12-22",
-        "weekday": 0
-      },
-      {
-        "count": 0,
-        "date": "2025-12-23",
-        "weekday": 1
-      },
-      {
-        "count": 0,
-        "date": "2025-12-24",
-        "weekday": 2
-      },
-      {
-        "count": 0,
-        "date": "2025-12-25",
-        "weekday": 3
-      },
-      {
-        "count": 0,
-        "date": "2025-12-26",
-        "weekday": 4
-      },
-      {
-        "count": 0,
-        "date": "2025-12-27",
-        "weekday": 5
-      },
       {
         "count": 0,
         "date": "2025-12-28",
@@ -1870,13 +1835,17 @@
         "count": 0,
         "date": "2026-12-26",
         "weekday": 5
+      },
+      {
+        "count": 0,
+        "date": "2026-12-27",
+        "weekday": 6
       }
     ],
-    "end": "2026-12-26",
+    "end": "2026-12-27",
     "max_day": 33,
     "peak_weekday": "Tue",
     "per_week": [
-      0,
       0,
       0,
       3,
@@ -1928,7 +1897,8 @@
       6,
       68,
       8,
-      17
+      17,
+      0
     ],
     "per_weekday": {
       "Fri": 21,
@@ -1940,7 +1910,7 @@
       "Wed": 62
     },
     "quietest_weekday": "Sun",
-    "start": "2025-12-21",
+    "start": "2025-12-28",
     "total": 309,
     "weekend_share_percent": 23.9,
     "weeks": 53
@@ -1998,7 +1968,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 299,
+      "commits": 301,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2096,7 +2066,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 33,
+      "days_since_push": 34,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": false,
@@ -2130,7 +2100,7 @@
     },
     {
       "commits": 65,
-      "days_since_push": 4,
+      "days_since_push": 5,
       "description": "Majid Al-Sakani | ماجد السكني — Full Stack Developer (Python, FastAPI, Django, React) from Yemen. Official personal portfolio and profile site.",
       "forks": 0,
       "is_active": true,
@@ -2180,8 +2150,8 @@
   },
   "totals": {
     "active_repositories": 5,
-    "commits": 624,
-    "disk_usage_kb": 88405,
+    "commits": 626,
+    "disk_usage_kb": 88528,
     "followers": 13,
     "forks": 7,
     "impact_score": 92,
