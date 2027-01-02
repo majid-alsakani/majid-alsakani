@@ -8,13 +8,13 @@
     "writes": 1
   },
   "config_source": "tools/profile-engine/profile-engine.toml",
-  "generated_at": "2027-01-01T19:48:01+00:00",
+  "generated_at": "2027-01-02T06:02:08+00:00",
   "heatmap": {
     "active_days": 44,
     "busiest_day": "2026-08-01",
     "busiest_day_count": 33,
     "consistency_percent": 11.9,
-    "daily_average": 0.84,
+    "daily_average": 0.83,
     "days": [
       {
         "count": 0,
@@ -1865,9 +1865,14 @@
         "count": 0,
         "date": "2027-01-01",
         "weekday": 4
+      },
+      {
+        "count": 0,
+        "date": "2027-01-02",
+        "weekday": 5
       }
     ],
-    "end": "2027-01-01",
+    "end": "2027-01-02",
     "max_day": 33,
     "peak_weekday": "Tue",
     "per_week": [
@@ -1993,7 +1998,7 @@
   "login": "majid-alsakani",
   "repositories": [
     {
-      "commits": 320,
+      "commits": 321,
       "days_since_push": 0,
       "description": "Backend & AI Systems Engineer and Product Builder building reliable Python APIs, automation platforms, and practical AI products.",
       "forks": 1,
@@ -2062,7 +2067,7 @@
     },
     {
       "commits": 53,
-      "days_since_push": 20,
+      "days_since_push": 21,
       "description": "🧭 Interactive bilingual (AR/EN) developer roadmaps by Majid Al-Sakani (ماجد السكني) — 9 paths incl. Professional Software Engineer, 225 topics, progress tracking. خرائط تعلّم البرمجة التفاعلية.",
       "forks": 0,
       "is_active": true,
@@ -2091,7 +2096,7 @@
     },
     {
       "commits": 36,
-      "days_since_push": 39,
+      "days_since_push": 40,
       "description": "منصة عربية لتعلّم الصينية عبر مسار HSK 1–9، بدروس قصيرة ومفردات وقاموس صيني–عربي. يضم هذا المستودع التوثيق والشعار ولقطات الموقع وخطة التسويق.",
       "forks": 1,
       "is_active": false,
@@ -2175,9 +2180,9 @@
   },
   "totals": {
     "active_repositories": 5,
-    "commits": 645,
-    "disk_usage_kb": 89453,
-    "followers": 13,
+    "commits": 646,
+    "disk_usage_kb": 89485,
+    "followers": 14,
     "forks": 7,
     "impact_score": 92,
     "public_repositories": 31,
